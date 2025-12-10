@@ -1,0 +1,9 @@
+# Prevent cursor from being included in the docker image
+.cursor
+# Virtual environment
+.venv
+# Python version
+.python-version
+# Uv Lock file
+uv.lock
+
